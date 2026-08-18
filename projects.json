@@ -1,0 +1,11 @@
+[
+    {
+        "slug": "derakuma",
+        "banner": "derakuma-banner_myg3lc.png",
+        "icon": "derakuma-icon_cyi1zz.png",
+        "name": "Derakuma",
+        "description": "A Fontobene library for the web.",
+        "github": "zeankundev/derakuma",
+        "demo": "https://www.npmjs.com/package/derakuma"
+    }
+]
