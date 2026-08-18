@@ -7,5 +7,32 @@
         "description": "A Fontobene library for the web.",
         "github": "zeankundev/derakuma",
         "demo": "https://www.npmjs.com/package/derakuma"
+    },
+    {
+        "slug": "compasscad",
+        "banner": "compasscad-banner_v7yt5c.png",
+        "icon": "compasscad-icon_fgtont.png",
+        "name": "CompassCAD",
+        "description": "CAD for the desktop and browser",
+        "github": "CompassCAD",
+        "demo": "https://github.com/CompassCAD/NextDesktop/releases/latest"
+    },
+    {
+        "slug": "motifdesigner",
+        "banner": "motifdesigner-banner_wqtkvy.png",
+        "icon": "motifdesigner-icon_lodgre.png",
+        "name": "MotifDesigner",
+        "description": "Motif GUI designer, for your retro desktop",
+        "github": "zeankundev/MotifDesigner",
+        "demo": "https://github.com/zeankundev/MotifDesigner/releases/latest"
+    },
+    {
+        "slug": "countlessreigns",
+        "banner": "countlessreigns-banner_ase2g5.png",
+        "icon": "countlessreigns-icon_cbpxzz.png",
+        "name": "Countless Reigns",
+        "description": "An RPG game in Unity, designed to kill your time.",
+        "github": "zeankundev/CountlessReigns",
+        "demo": "https://zeankundev.itch.io/countless-reigns"
     }
 ]
