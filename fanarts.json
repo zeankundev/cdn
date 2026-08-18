@@ -1,8 +1,51 @@
 [
   {
-    "file": "burbabobbles_pwaqwb.png",
+    "fileName": "burbabobbles_pwaqwb.png",
     "artist": "burbabobble",
     "artist_url": "https://instagram.com/burbabobble7",
-    "year": 2026
+    "year": 2026,
+    "desc": null
+  },
+  {
+    "fileName": "dazzlingblues_jwkhri.jpg",
+    "artist": "Choco Panda Kat",
+    "artist_url": "https://instagram.com/goodpanda_77",
+    "year": 2025,
+    "desc": "album cover for dazzling blues"
+  },
+  {
+    "fileName": "dash-weirdone_mvfe4l.png",
+    "artist": "DashdroidSonic Halo",
+    "artist_url": "https://www.youtube.com/@AngelTheStickmin",
+    "year": 2021,
+    "desc": "weird drawing of me, maybe?"
+  },
+  {
+    "fileName": "katrins-2021_aspduj.jpg",
+    "artist": "Katrin the Mephiles",
+    "artist_url": "https://instagram.com/goodpanda_77",
+    "year": 2021,
+    "desc": "old picture of me!"
+  },
+  {
+    "fileName": "backgroundahh_ia9vd3.png",
+    "artist": "Katrin the Mephiles",
+    "artist_url": "https://instagram.com/goodpanda_77",
+    "year": 2020,
+    "desc": "zeankun and the gang"
+  },
+  {
+    "fileName": "oldcollab_v4k6vv.jpg",
+    "artist": "GamerCrystalWolf",
+    "artist_url": "https://www.youtube.com/@Gamer_Katari",
+    "year": 2021,
+    "desc": "old collab we did? (now a deleted video)"
+  },
+  {
+    "fileName": "Ultimate_Zean_npetly.jpg",
+    "artist": "Choco Panda Kat",
+    "artist_url": "https://instagram.com/goodpanda_77",
+    "year": 2026,
+    "desc": "18th birthday art!"
   }
 ]
